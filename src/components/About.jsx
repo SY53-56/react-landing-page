@@ -3,7 +3,7 @@ import { assets } from '../assets/assets'
 
 export default function About() {
   return (
- <section className="flex w-full flex-col items-center mt-16">
+ <section id='Abouts' className="flex w-full flex-col items-center mt-16">
   <h1 className="text-3xl lg:text-5xl font-bold px-6 text-center">
     About <span className="font-light underline decoration-2">Our Brand</span>
   </h1>

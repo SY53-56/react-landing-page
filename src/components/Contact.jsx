@@ -2,8 +2,9 @@ import React from 'react'
 import Form from './Form'
 
 export default function Contact() {
+   
   return (
-    <section className='mt-26 w-full flex flex-col items-center justify-center'>
+    <section id='Contact' className='mt-26 w-full flex flex-col items-center justify-center'>
           <h1 className="text-5xl font-bold text-center">
     Contact <span className="underline font-light  decoration-1 underline-offset-4'">With Us</span>
       </h1>

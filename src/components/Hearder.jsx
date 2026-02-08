@@ -1,15 +1,25 @@
-import React, { useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import { assets } from '../assets/assets'
 import { MenuIcon, X } from 'lucide-react'
+import gsap from 'gsap'
+import HeaderAnimation from './animation/HeaderAnimation'
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false)
-
+ const headerRef = useRef()
   const toggleMenu = () => setIsOpen(prev => !prev)
   const closeMenu = () => setIsOpen(false)
+  
+  useEffect(()=>{
+ const ctx = gsap.context(()=>{
+ HeaderAnimation(headerRef)
+ })
+ return ()=>ctx.revert()
+  },[])
+
 
   return (
-    <header className="w-full relative flex py-5 justify-between items-center px-4 lg:px-20">
+    <header ref={headerRef} className="w-full relative flex py-5 justify-between items-center px-4 lg:px-20">
       {/* Logo */}
       <img src={assets.logo} alt="Logo" />
 
@@ -18,7 +28,7 @@ export default function Header() {
         <ul className="flex gap-10 text-white">
           <li><a href="#Home">Home</a></li>
           <li><a href="#Abouts">Abouts</a></li>
-          <li><a href="#Project">Project</a></li>
+          <li><a href="#Projects">Project</a></li>
           <li><a href="#Testimonials">Testimonials</a></li>
         </ul>
       </nav>

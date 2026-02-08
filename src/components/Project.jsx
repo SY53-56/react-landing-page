@@ -16,7 +16,7 @@ export default function Project() {
   }
 
   return (
-    <section className="mt-36 relative flex w-full flex-col items-center">
+    <section id='Projects' className="mt-36 relative flex w-full flex-col items-center">
 
       <h1 className="text-4xl font-bold text-center">
         Projects <span className="underline font-light  decoration-1 underline-offset-4'">Completed</span>

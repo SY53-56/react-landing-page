@@ -1,6 +1,7 @@
 import React from 'react'
 
 export default function Form() {
+  
   return (
     <form action="" className='flex w-[750px] max-w-full h-auto flex-col gap-5 p-4 mt-14'>
       
@@ -23,7 +24,7 @@ export default function Form() {
       </div>
 
       {/* Button: self-center stops it from taking full width */}
-      <button className='px-8 mt-5 py-2 rounded-md bg-blue-500 text-white font-bold self-center hover:bg-blue-600 transition-colors'>
+      <button className='px-8 mt-5 py-2 rounded-md bg-blue-500 cursor-pointer text-white font-bold self-center hover:bg-blue-600 transition-colors'>
         Submit
       </button>
 
